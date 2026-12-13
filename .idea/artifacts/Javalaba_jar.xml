@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Javalaba:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Javalaba_jar</output-path>
+    <root id="archive" name="Javalaba.jar">
+      <element id="module-output" name="Javalaba" />
+    </root>
+  </artifact>
+</component>

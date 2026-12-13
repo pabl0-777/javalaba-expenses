@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes","u":"allclasses-index.html"},{"p":"expenses","l":"ExcelExporter"},{"p":"expenses","l":"Expense"},{"p":"expenses","l":"ExpenseManager"},{"p":"expenses","l":"ExpenseWindow"},{"p":"expenses","l":"Main"}];updateSearchResults();
